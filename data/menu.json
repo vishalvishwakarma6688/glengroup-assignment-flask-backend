@@ -1,0 +1,165 @@
+[
+  {
+    "id": "item-1",
+    "name": "Artisanal Espresso",
+    "description": "Rich double-shot espresso made from single-origin Arabica beans.",
+    "price": 299,
+    "category": "Beverages",
+    "icon": "☕",
+    "image": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=400&q=80",
+    "available": true
+  },
+  {
+    "id": "item-2",
+    "name": "Vanilla Oat Latte",
+    "description": "Smooth espresso with creamy oat milk and organic Madagascar vanilla syrup.",
+    "price": 349,
+    "category": "Beverages",
+    "icon": "🥤",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80",
+    "available": true
+  },
+  {
+    "id": "item-3",
+    "name": "Iced Matcha Latte",
+    "description": "Ceremonial grade Japanese matcha whisked with fresh milk and ice.",
+    "price": 399,
+    "category": "Beverages",
+    "icon": "🍵",
+    "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=400&q=80",
+    "available": true
+  },
+  {
+    "id": "item-4",
+    "name": "Fresh Berry Smoothie",
+    "description": "Blended strawberries, blueberries, Greek yogurt, and raw honey.",
+    "price": 379,
+    "category": "Beverages",
+    "icon": "🍓",
+    "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=400&q=80",
+    "available": true
+  },
+  {
+    "id": "item-5",
+    "name": "Truffle Mushroom Burger",
+    "description": "Angus beef patty topped with sautéed mushrooms, Swiss cheese, and truffle aioli.",
+    "price": 549,
+    "category": "Main Course",
+    "icon": "🍔",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80",
+    "spicyLevel": 1,
+    "isVegetarian": false,
+    "available": true
+  },
+  {
+    "id": "item-6",
+    "name": "Avocado & Egg Toast",
+    "description": "Sourdough toast topped with smashed avocado, poached eggs, and chili flakes.",
+    "price": 429,
+    "category": "Starters",
+    "icon": "🥑",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-7",
+    "name": "Margherita Flatbread",
+    "description": "Artisan flatbread with fresh mozzarella, San Marzano tomatoes, and basil.",
+    "price": 469,
+    "category": "Starters",
+    "icon": "🍕",
+    "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-8",
+    "name": "Crispy Truffle Fries",
+    "description": "Golden hand-cut fries tossed with parmesan cheese, parsley, and truffle oil.",
+    "price": 299,
+    "category": "Starters",
+    "icon": "🍟",
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-9",
+    "name": "Garlic Butter Prawns",
+    "description": "Sautéed jumbo prawns in white wine, garlic, and fresh herb butter sauce.",
+    "price": 649,
+    "category": "Starters",
+    "icon": "🦐",
+    "image": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": false,
+    "available": true
+  },
+  {
+    "id": "item-10",
+    "name": "Grilled Salmon Fillet",
+    "description": "Wild-caught salmon served with roasted asparagus and lemon herb butter.",
+    "price": 799,
+    "category": "Main Course",
+    "icon": "🐟",
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": false,
+    "available": true
+  },
+  {
+    "id": "item-11",
+    "name": "Creamy Alfredo Pasta",
+    "description": "Fettuccine tossed in rich parmesan cream sauce with garlic sourdough toast.",
+    "price": 499,
+    "category": "Main Course",
+    "icon": "🍝",
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-12",
+    "name": "BBQ Pulled Chicken Sandwich",
+    "description": "Slow-cooked smoked chicken in tangy BBQ sauce with crunchy coleslaw.",
+    "price": 479,
+    "category": "Main Course",
+    "icon": "🥪",
+    "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=400&q=80",
+    "spicyLevel": 2,
+    "isVegetarian": false,
+    "available": true
+  },
+  {
+    "id": "item-13",
+    "name": "Belgian Chocolate Lava Cake",
+    "description": "Warm dark chocolate cake with a molten center, served with vanilla bean ice cream.",
+    "price": 329,
+    "category": "Desserts",
+    "icon": "🍰",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-14",
+    "name": "New York Cheesecake",
+    "description": "Classic creamy cheesecake on a graham cracker crust with raspberry coulis.",
+    "price": 299,
+    "category": "Desserts",
+    "icon": "🧀",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  },
+  {
+    "id": "item-15",
+    "name": "Classic Tiramisu",
+    "description": "Traditional Italian dessert with ladyfingers dipped in espresso and layered with mascarpone.",
+    "price": 349,
+    "category": "Desserts",
+    "icon": "🍨",
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=400&q=80",
+    "isVegetarian": true,
+    "available": true
+  }
+]
